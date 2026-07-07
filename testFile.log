@@ -1,2 +1,2 @@
-11:35:32.532 DEBUG 
- fr.diginamic.service.AppService – Message: Traitement 1 : param = test
+11:40:48.301 527        DEBUG fr.diginamic.service.AppService – Message: Traitement 1 : param = test
+11:40:50.870 475        DEBUG fr.diginamic.service.AppService – Message: Traitement 1 : param = test

@@ -5,7 +5,7 @@
         <append>true</append>
         <immediateFlush>true</immediateFlush>
         <encoder>
-            <Pattern>%d{HH:mm:ss.SSS} %level %n %logger{36} – Message: %msg</Pattern>
+            <Pattern>%d{HH:mm:ss.SSS} %-10relative %level %logger{36} – Message: %msg%n</Pattern>
         </encoder>
     </appender>
     <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
