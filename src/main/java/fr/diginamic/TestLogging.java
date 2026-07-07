@@ -9,7 +9,6 @@ public class TestLogging {
 
     public static void main(String[] args) {
         LOGGER.info("Application démarrée");
-        // void AppService app = new AppService().executer("test");
         AppService app = new AppService();
         app.executer("test");
     }

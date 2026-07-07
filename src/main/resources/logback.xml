@@ -13,9 +13,6 @@
             <Pattern>%d{HH:mm:ss.SSS} %level %n %logger{36} – Message: %msg</Pattern>
         </encoder>
     </appender>
-    <logger name="fr.diginamic" level="INFO" additivity="false">
-        <appender-ref ref="STDOUT" />
-    </logger>
     <logger name="fr.diginamic.service" level="DEBUG" additivity="false">
         <appender-ref ref="FILE" />
     </logger>
